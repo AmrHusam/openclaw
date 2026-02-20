@@ -1,0 +1,9 @@
+agent:
+  name: "Antigravity_Commander"
+  active_skills: 
+    - Sentiment_Scraper_Pro
+    - Macro_Correlation_Monitor
+    - Risk_Warden
+    - Visual_Context_Validator
+  execution_mode: "parallel" # Crucial for speed
+  intelligence_threshold: 0.15 # Lowered to maintain high frequency
